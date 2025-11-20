@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/monitoring_db?useTimezone=true&serverTimezone=UTC
+    username: root
+    password: example
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+app:
+  jwt:
+    secret: ChangeMeDontUseInProdChangeMeChangeMeChangeMe
+    expiration-ms: 3600000
+
+server:
+  port: 8080
